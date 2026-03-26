@@ -1,0 +1,118 @@
+=======================================================
+  SafariSathi AI — Agent Build Prompts
+  CodeQuest 2026 | Supervity Auto Platform
+=======================================================
+
+PROMPT 1 — Initial Agent Setup
+-------------------------------
+I want to build an AI Travel Planner & Trip Intelligence Agent.
+
+This agent should:
+1. Accept user inputs: destination, travel dates, budget (in INR),
+   number of travellers, and interests (adventure/food/culture etc.)
+2. Search the web for best routes, transport options, estimated
+   costs, hotels, and local highlights for the destination
+3. Generate a detailed Day-by-Day Itinerary Document (PDF) with
+   timing, places, food spots, and travel tips
+4. Create a visual Trip Overview Poster using Image Generation
+   showing the destination highlights
+5. Generate a Travel Presentation (PPT) to share with
+   travel companions
+6. Include a Budget Breakdown section covering transport,
+   hotels, food, and activities
+
+Please set this up as a structured AI agent workflow.
+
+
+PROMPT 2 — Connect Integrations
+---------------------------------
+Now connect the following tools to this agent:
+- Web Search (to find travel info, costs, routes, hotels)
+- Document Generation (to create the itinerary PDF)
+- Image Generation (to create the travel destination poster)
+- PPT Generation (to create travel presentation)
+- PDF Generation (to export the final trip plan)
+
+Make each tool trigger automatically based on user inputs.
+
+
+PROMPT 3 — Define Agent Logic
+-------------------------------
+Here is the exact workflow logic for this agent:
+
+STEP 1 — Take these inputs from the user:
+- Destination (e.g., Goa, Manali, Kerala)
+- Travel Start Date and End Date
+- Total Budget in INR
+- Number of Travellers
+- Interests (choose from: Adventure, Food, Culture, Nature,
+  Shopping, Relaxation)
+
+STEP 2 — Web Search for:
+- Best time to visit and current weather
+- Top 10 places to visit at the destination
+- Best local food and restaurants
+- Estimated hotel costs (budget/mid/luxury options)
+- Transport options from user's city to destination
+- Local transport options at destination
+- Hidden gems and travel tips
+
+STEP 3 — Generate Day-by-Day Itinerary with:
+- Each day's morning, afternoon, evening plan
+- Places to visit with timings
+- Food recommendations for each meal
+- Estimated cost per day
+- Travel tips and important notes
+
+STEP 4 — Generate Budget Breakdown with:
+- Transport cost (to/from destination)
+- Accommodation cost (per night x number of nights)
+- Food cost per day
+- Activities and entry fees
+- Miscellaneous/emergency fund
+- TOTAL estimated cost vs user's budget
+
+STEP 5 — Create a visual Trip Poster showing:
+- Destination name in bold
+- Top 3 highlights of the trip
+- Travel dates
+- A beautiful scenic description of the place
+
+STEP 6 — Create a PPT presentation with slides:
+- Slide 1: Trip Title + Destination
+- Slide 2: Destination Overview
+- Slide 3: Day-by-Day Itinerary Summary
+- Slide 4: Budget Breakdown
+- Slide 5: Top Must-Visit Places
+- Slide 6: Travel Tips & Packing List
+
+STEP 7 — Export everything as a final PDF Trip Report
+
+
+PROMPT 4 — Test Inputs Used
+------------------------------
+Destination        : Goa, India
+Travel Dates       : 10 April to 13 April 2026
+Total Budget       : Rs. 25,000 INR
+Number of Travellers: 2
+Interests          : Beach, Food, Culture, Nightlife
+
+
+PROMPT 5 — Save as Operator
+------------------------------
+Save this entire agent as an Operator named:
+"SafariSathi AI — Your Intelligent Travel Companion"
+
+Operator description:
+"An AI-powered travel planning agent that takes your destination,
+dates, budget and interests — and instantly generates a complete
+trip plan including itinerary, budget breakdown, travel poster,
+PPT presentation, and a downloadable PDF report."
+
+Make it available as a public Auto App for demo purposes.
+
+=======================================================
+  Built by: Gowtham Lovely Kumari
+  Event   : CodeQuest 2026
+  Platform: auto.supervity.ai
+=======================================================
